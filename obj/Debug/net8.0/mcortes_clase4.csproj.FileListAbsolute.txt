@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\mcortes_clase4\bin\Debug\net8.0\mcortes_clase4.exe
+C:\Users\Alumno\Desktop\mcortes_clase4\bin\Debug\net8.0\mcortes_clase4.deps.json
+C:\Users\Alumno\Desktop\mcortes_clase4\bin\Debug\net8.0\mcortes_clase4.runtimeconfig.json
+C:\Users\Alumno\Desktop\mcortes_clase4\bin\Debug\net8.0\mcortes_clase4.dll
+C:\Users\Alumno\Desktop\mcortes_clase4\bin\Debug\net8.0\mcortes_clase4.pdb
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\mcortes_clase4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\mcortes_clase4.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\mcortes_clase4.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\mcortes_clase4.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\mcortes_clase4.dll
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\refint\mcortes_clase4.dll
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\mcortes_clase4.pdb
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\mcortes_clase4.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\mcortes_clase4\obj\Debug\net8.0\ref\mcortes_clase4.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "mcortes_clase4/1.0.0": {
+        "runtime": {
+          "mcortes_clase4.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "mcortes_clase4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
